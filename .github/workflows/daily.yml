@@ -279,27 +279,42 @@ jobs:
         env:
           SUB_ENC_KEY: ${{ secrets.SUB_ENC_KEY }}
         run: |
-          if [ -z "$SUB_ENC_KEY" ] || [ ! -f export/subs/fast.yaml ]; then
-            echo "跳过加密发布：缺少 SUB_ENC_KEY 或 export/subs/fast.yaml"
+          if [ -z "$SUB_ENC_KEY" ]; then
+            echo "跳过加密发布：缺少 SUB_ENC_KEY"
             exit 0
           fi
-          # 高速榜(实测带宽>=1MB/s) -> 交错分4个url-test子组选最快可用 -> load-balance聚合带宽
-          # 同时注入按目标IP分流(私网/CN直连)与sniffer(不接管DNS)
-          python3 router_export.py export/subs/fast.yaml export/subs/fast_router.yaml
-          openssl enc -aes-256-cbc -pbkdf2 -iter 10000 -salt \
-            -in export/subs/fast_router.yaml -out data/sub.enc \
-            -pass pass:"$SUB_ENC_KEY"
-          # 记录本轮构建时间与条数，便于路由器判断是否更新
-          nodes=$(grep -c '^- name:' export/subs/fast.yaml || true)
-          printf 'updated=%s nodes=%s\n' "$(date -u '+%Y-%m-%dT%H:%M:%SZ')" "$nodes" > data/sub.meta
-          echo "加密订阅已生成: data/sub.enc ($(wc -c < data/sub.enc) bytes, $nodes nodes)"
+          TS=$(date -u '+%Y-%m-%dT%H:%M:%SZ')
+          # ===== 带宽版: 高速榜 fast.yaml -> 4子组url-test + load-balance 聚合带宽 =====
+          if [ -f export/subs/fast.yaml ]; then
+            python3 router_export.py export/subs/fast.yaml export/subs/fast_router.yaml
+            openssl enc -aes-256-cbc -pbkdf2 -iter 10000 -salt \
+              -in export/subs/fast_router.yaml -out data/sub.enc \
+              -pass pass:"$SUB_ENC_KEY"
+            n=$(grep -c '^- name:' export/subs/fast.yaml || true)
+            printf 'updated=%s nodes=%s\n' "$TS" "$n" > data/sub.meta
+            echo "带宽版: data/sub.enc ($(wc -c < data/sub.enc) bytes, $n nodes)"
+          else
+            echo "跳过带宽版: 无 fast.yaml"
+          fi
+          # ===== 速度版: 低延迟榜 lowlat.yaml -> 单一 url-test 纯延迟优先 =====
+          if [ -f export/subs/lowlat.yaml ] && [ -f router_export_speed.py ]; then
+            python3 router_export_speed.py export/subs/lowlat.yaml export/subs/lowlat_router.yaml
+            openssl enc -aes-256-cbc -pbkdf2 -iter 10000 -salt \
+              -in export/subs/lowlat_router.yaml -out data/sub_speed.enc \
+              -pass pass:"$SUB_ENC_KEY"
+            ns=$(grep -c '^- name:' export/subs/lowlat.yaml || true)
+            printf 'updated=%s nodes=%s\n' "$TS" "$ns" > data/sub_speed.meta
+            echo "速度版: data/sub_speed.enc ($(wc -c < data/sub_speed.enc) bytes, $ns nodes)"
+          else
+            echo "跳过速度版: 无 lowlat.yaml 或 router_export_speed.py"
+          fi
 
       # 把加密产物一起提交（在"提交更新"之后单列，避免改动上游提交步骤）
       - name: 提交加密订阅（fork 本地）
         if: steps.gate.outputs.skip != 'true'
         continue-on-error: true
         run: |
-          git add -f data/sub.enc data/sub.meta 2>/dev/null || true
+          git add -f data/sub.enc data/sub.meta data/sub_speed.enc data/sub_speed.meta 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "加密订阅无变化"
             exit 0
