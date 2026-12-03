@@ -268,6 +268,53 @@ jobs:
           retention-days: 1
           if-no-files-found: ignore
 
+      # ===== [DSH fork local] 加密发布优选订阅给自有路由器 =====
+      # 仅本 fork 使用；不改动采集/测评/导出等上游核心逻辑。
+      # 把本轮真测优选 best.yaml 用 SUB_ENC_KEY(AES-256-CBC+PBKDF2) 加密后
+      # 写到 data/sub.enc（密文公开无意义），供 OpenWrt 路由器定时拉取解密。
+      # 失败不影响上游主流程，也不阻断发布。
+      - name: 加密发布优选订阅（fork 本地）
+        if: steps.gate.outputs.skip != 'true'
+        continue-on-error: true
+        env:
+          SUB_ENC_KEY: ${{ secrets.SUB_ENC_KEY }}
+        run: |
+          if [ -z "$SUB_ENC_KEY" ] || [ ! -f export/subs/best.yaml ]; then
+            echo "跳过加密发布：缺少 SUB_ENC_KEY 或 export/subs/best.yaml"
+            exit 0
+          fi
+          openssl enc -aes-256-cbc -pbkdf2 -iter 10000 -salt \
+            -in export/subs/best.yaml -out data/sub.enc \
+            -pass pass:"$SUB_ENC_KEY"
+          # 记录本轮构建时间与条数，便于路由器判断是否更新
+          nodes=$(grep -c '^  name:' export/subs/best.yaml || true)
+          printf 'updated=%s nodes=%s\n' "$(date -u '+%Y-%m-%dT%H:%M:%SZ')" "$nodes" > data/sub.meta
+          echo "加密订阅已生成: data/sub.enc ($(wc -c < data/sub.enc) bytes, $nodes nodes)"
+
+      # 把加密产物一起提交（在"提交更新"之后单列，避免改动上游提交步骤）
+      - name: 提交加密订阅（fork 本地）
+        if: steps.gate.outputs.skip != 'true'
+        continue-on-error: true
+        run: |
+          git add -f data/sub.enc data/sub.meta 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "加密订阅无变化"
+            exit 0
+          fi
+          git config user.name "node-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git commit -m "chore: 更新加密优选订阅 $(date -u '+%Y-%m-%dT%H:%M:%SZ')"
+          for i in 1 2 3; do
+            git fetch -q origin main
+            if git merge-base --is-ancestor origin/main HEAD; then
+              git push && exit 0
+            else
+              git merge --no-edit -X ours origin/main
+            fi
+            sleep 5
+          done
+          echo "加密订阅推送失败（不影响主流程）"
+
       # jsDelivr 有 12 小时缓存，push 后主动清一次，备用入口才能立刻看到新内容
       - name: 清理 jsDelivr 缓存
         if: steps.gate.outputs.skip != 'true'
