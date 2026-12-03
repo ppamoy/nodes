@@ -286,16 +286,16 @@ jobs:
           TS=$(date -u '+%Y-%m-%dT%H:%M:%SZ')
           # ===== 主订阅(VPS主力): 自有VPS fallback + 免费高速节点分流 =====
           # VPS 用 IP + ASCII 节点名，兼容老版 OpenClash 的 ruby/DoH 限制
-          if [ -f export/subs/fast.yaml ] && [ -f router_export_vps.py ]; then
-            python3 router_export_vps.py export/subs/fast.yaml export/subs/vps_router.yaml
+          if [ -f export/subs/fast.yaml ] && [ -f router_export_vps_dual.py ]; then
+            python3 router_export_vps_dual.py export/subs/fast.yaml export/subs/vps_dual_router.yaml
             openssl enc -aes-256-cbc -pbkdf2 -iter 10000 -salt \
-              -in export/subs/vps_router.yaml -out data/sub.enc \
+              -in export/subs/vps_dual_router.yaml -out data/sub.enc \
               -pass pass:"$SUB_ENC_KEY"
             n=$(grep -c '^- name:' export/subs/fast.yaml || true)
             printf 'updated=%s nodes=%s\n' "$TS" "$n" > data/sub.meta
-            echo "VPS主力版: data/sub.enc ($(wc -c < data/sub.enc) bytes, $n free nodes)"
+            echo "VPS1+VPS2双LB版: data/sub.enc ($(wc -c < data/sub.enc) bytes, $n free nodes)"
           else
-            echo "跳过VPS主力版: 无 fast.yaml 或 router_export_vps.py"
+            echo "跳过VPS双LB版: 无 fast.yaml 或 router_export_vps_dual.py"
           fi
           # ===== 速度版: 低延迟榜 lowlat.yaml -> 单一 url-test 纯延迟优先 =====
           if [ -f export/subs/lowlat.yaml ] && [ -f router_export_speed.py ]; then
