@@ -283,8 +283,10 @@ jobs:
             echo "跳过加密发布：缺少 SUB_ENC_KEY 或 export/subs/best.yaml"
             exit 0
           fi
+          # 注入按目标 IP 分流规则(私网/CN直连,其余代理)与 sniffer(不接管DNS)
+          python3 router_export.py export/subs/best.yaml export/subs/best_router.yaml
           openssl enc -aes-256-cbc -pbkdf2 -iter 10000 -salt \
-            -in export/subs/best.yaml -out data/sub.enc \
+            -in export/subs/best_router.yaml -out data/sub.enc \
             -pass pass:"$SUB_ENC_KEY"
           # 记录本轮构建时间与条数，便于路由器判断是否更新
           nodes=$(grep -c '^  name:' export/subs/best.yaml || true)
