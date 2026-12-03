@@ -63,7 +63,7 @@
      "name": "独立率",
      "score": 6.0,
      "max": 6,
-     "note": "独立率 62%"
+     "note": "独立率 63%"
     },
     {
      "name": "新鲜度",
@@ -145,7 +145,7 @@
      "name": "样本置信",
      "score": 4.0,
      "max": 4,
-     "note": "样本 87 条"
+     "note": "样本 86 条"
     },
     {
      "name": "独立新增",
@@ -543,7 +543,7 @@
     },
     {
      "name": "稳定性",
-     "score": 11.0,
+     "score": 14.0,
      "max": 14,
      "note": "连败 0 · 近 6 轮波动 43pp"
     },
@@ -552,6 +552,100 @@
      "score": 8.0,
      "max": 8,
      "note": "可连 100%"
+    },
+    {
+     "name": "合规/类型",
+     "score": 6.0,
+     "max": 6,
+     "note": "有许可证 MIT · 聚合"
+    }
+   ],
+   "priority_penalty": 0,
+   "priority_eff": 7,
+   "dup_rate": 42.9,
+   "effective": 0
+  },
+  {
+   "id": "zixf-base64",
+   "name": "node-sub-zixf",
+   "url": "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt",
+   "type": "aggregator",
+   "format": "v2ray-base64",
+   "license": null,
+   "priority": 6,
+   "checked_at": "12-03 16:02",
+   "http": 200,
+   "http_ms": 27,
+   "source_age_h": 0.2,
+   "parsed": 794,
+   "declared": 795,
+   "kept": 255,
+   "unique": 245,
+   "dup": 549,
+   "probe_total": 24,
+   "probe_ok": 23,
+   "alive_pct": 96,
+   "rtest": 87,
+   "rok": 38,
+   "real_pct": 43.7,
+   "fails_total": 0,
+   "fails_streak": 0,
+   "last_error": null,
+   "quality": 96,
+   "observation_cap": null,
+   "score": 75.6,
+   "grade": "B",
+   "grade_raw": "B",
+   "state": "ok",
+   "state_label": "正常",
+   "dims": [
+    {
+     "name": "真实可用率",
+     "score": 21.9,
+     "max": 32,
+     "note": "38/87 = 44%"
+    },
+    {
+     "name": "真实可用条数",
+     "score": 5.5,
+     "max": 10,
+     "note": "可用 38 条"
+    },
+    {
+     "name": "样本置信",
+     "score": 4.0,
+     "max": 4,
+     "note": "样本 87 条"
+    },
+    {
+     "name": "独立新增",
+     "score": 7.5,
+     "max": 10,
+     "note": "独立 245 条"
+    },
+    {
+     "name": "独立率",
+     "score": 3.7,
+     "max": 6,
+     "note": "独立率 31%"
+    },
+    {
+     "name": "新鲜度",
+     "score": 10.0,
+     "max": 10,
+     "note": "0 小时前更新"
+    },
+    {
+     "name": "稳定性",
+     "score": 12.0,
+     "max": 14,
+     "note": "连败 0 · 近 6 轮波动 20pp"
+    },
+    {
+     "name": "TCP 可连率",
+     "score": 8.0,
+     "max": 8,
+     "note": "可连 96%"
     },
     {
      "name": "合规/类型",
@@ -779,7 +873,7 @@
    "fails_total": 0,
    "fails_streak": 0,
    "last_error": null,
-   "quality": 93,
+   "quality": 92,
    "observation_cap": null,
    "score": 52.8,
    "grade": "C",
@@ -833,7 +927,7 @@
      "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "可连 93%"
+     "note": "可连 92%"
     },
     {
      "name": "合规/类型",
@@ -983,9 +1077,9 @@
     },
     {
      "name": "真实可用条数",
-     "score": 4.2,
+     "score": 4.5,
      "max": 10,
-     "note": "可用 16 条"
+     "note": "可用 19 条"
     },
     {
      "name": "样本置信",
@@ -1465,7 +1559,7 @@
     },
     {
      "name": "独立新增",
-     "score": 7.5,
+     "score": 7.4,
      "max": 10,
      "note": "独立 232 条"
     },

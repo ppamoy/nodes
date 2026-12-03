@@ -218,23 +218,23 @@
   {
    "key": "sg",
    "label": "新加坡",
-   "count": 13,
+   "count": 11,
    "files": {
     "clash": {
      "file": "sg.yaml",
-     "verified": 13
+     "verified": 11
     },
     "singbox": {
      "file": "sg.json",
-     "verified": 13
+     "verified": 11
     },
     "uri": {
      "file": "sg.txt",
-     "verified": 13
+     "verified": 11
     },
     "b64": {
      "file": "sg.b64",
-     "verified": 13
+     "verified": 11
     }
    }
   },
