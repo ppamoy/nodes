@@ -33,61 +33,61 @@
    "grade": "A",
    "grade_raw": "A",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 27.8,
      "max": 32,
      "note": "51/87 = 59%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 5.9,
      "max": 10,
-     "note": "鍙敤 51 鏉?
+     "note": "可用 51 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 4.0,
      "max": 4,
-     "note": "鏍锋湰 87 鏉?
+     "note": "样本 87 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 7.8,
      "max": 10,
-     "note": "鐙珛 294 鏉?
+     "note": "独立 294 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 6.0,
      "max": 6,
-     "note": "鐙珛鐜?63%"
+     "note": "独立率 63%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 8.7,
      "max": 10,
-     "note": "5 灏忔椂鍓嶆洿鏂?
+     "note": "5 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 11.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?25pp"
+     "note": "连败 0 · 近 6 轮波动 25pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 100%"
+     "note": "可连 100%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 6.0,
      "max": 6,
-     "note": "鏈夎鍙瘉 MIT 路 鑱氬悎"
+     "note": "有许可证 MIT · 聚合"
     }
    ],
    "priority_penalty": 0,
@@ -127,61 +127,61 @@
    "grade": "B",
    "grade_raw": "B",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 21.9,
      "max": 32,
      "note": "38/87 = 44%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 5.5,
      "max": 10,
-     "note": "鍙敤 38 鏉?
+     "note": "可用 38 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 4.0,
      "max": 4,
-     "note": "鏍锋湰 86 鏉?
+     "note": "样本 86 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 7.5,
      "max": 10,
-     "note": "鐙珛 249 鏉?
+     "note": "独立 249 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 3.8,
      "max": 6,
-     "note": "鐙珛鐜?31%"
+     "note": "独立率 31%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 10.0,
      "max": 10,
-     "note": "1 灏忔椂鍓嶆洿鏂?
+     "note": "1 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 12.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?20pp"
+     "note": "连败 0 · 近 6 轮波动 20pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 100%"
+     "note": "可连 100%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 3.0,
      "max": 6,
-     "note": "浠撳簱鏈０鏄庤鍙瘉 路 鑱氬悎"
+     "note": "仓库未声明许可证 · 聚合"
     }
    ],
    "priority_penalty": 0,
@@ -221,61 +221,61 @@
    "grade": "B",
    "grade_raw": "B",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 20.1,
      "max": 32,
      "note": "34/87 = 39%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 5.3,
      "max": 10,
-     "note": "鍙敤 34 鏉?
+     "note": "可用 34 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 4.0,
      "max": 4,
-     "note": "鏍锋湰 87 鏉?
+     "note": "样本 87 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 7.1,
      "max": 10,
-     "note": "鐙珛 185 鏉?
+     "note": "独立 185 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 3.8,
      "max": 6,
-     "note": "鐙珛鐜?32%"
+     "note": "独立率 32%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 6.7,
      "max": 10,
-     "note": "18 灏忔椂鍓嶆洿鏂?
+     "note": "18 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 11.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?32pp"
+     "note": "连败 0 · 近 6 轮波动 32pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 100%"
+     "note": "可连 100%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 6.0,
      "max": 6,
-     "note": "鏈夎鍙瘉 GPL-3.0 路 鑱氬悎"
+     "note": "有许可证 GPL-3.0 · 聚合"
     }
    ],
    "priority_penalty": 0,
@@ -285,7 +285,7 @@
   },
   {
    "id": "freeharbor-verified",
-   "name": "FreeHarbor路verified",
+   "name": "FreeHarbor·verified",
    "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/verified.txt",
    "type": "aggregator",
    "format": "v2ray-plain",
@@ -315,61 +315,61 @@
    "grade": "B",
    "grade_raw": "B",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 18.8,
      "max": 32,
      "note": "31/86 = 36%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 5.2,
      "max": 10,
-     "note": "鍙敤 31 鏉?
+     "note": "可用 31 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 4.0,
      "max": 4,
-     "note": "鏍锋湰 86 鏉?
+     "note": "样本 86 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 6.7,
      "max": 10,
-     "note": "鐙珛 132 鏉?
+     "note": "独立 132 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 6.0,
      "max": 6,
-     "note": "鐙珛鐜?53%"
+     "note": "独立率 53%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 10.0,
      "max": 10,
-     "note": "2 灏忔椂鍓嶆洿鏂?
+     "note": "2 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 12.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?23pp"
+     "note": "连败 0 · 近 6 轮波动 23pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 100%"
+     "note": "可连 100%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 6.0,
      "max": 6,
-     "note": "鏈夎鍙瘉 MIT 路 鑱氬悎"
+     "note": "有许可证 MIT · 聚合"
     }
    ],
    "priority_penalty": 0,
@@ -409,61 +409,61 @@
    "grade": "B",
    "grade_raw": "B",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 16.8,
      "max": 32,
      "note": "5/16 = 31%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 2.7,
      "max": 10,
-     "note": "鍙敤 5 鏉?
+     "note": "可用 5 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 1.1,
      "max": 4,
-     "note": "鏍锋湰 16 鏉?
+     "note": "样本 16 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 4.0,
      "max": 10,
-     "note": "鐙珛 18 鏉?
+     "note": "独立 18 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 6.0,
      "max": 6,
-     "note": "鐙珛鐜?90%"
+     "note": "独立率 90%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 10.0,
      "max": 10,
-     "note": "0 灏忔椂鍓嶆洿鏂?
+     "note": "0 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 14.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?6pp"
+     "note": "连败 0 · 近 6 轮波动 6pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 100%"
+     "note": "可连 100%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 3.0,
      "max": 6,
-     "note": "浠撳簱鏈０鏄庤鍙瘉 路 鍘熷垱"
+     "note": "仓库未声明许可证 · 原创"
     }
    ],
    "priority_penalty": 0,
@@ -503,61 +503,61 @@
    "grade": "B",
    "grade_raw": "B",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 32.0,
      "max": 32,
      "note": "11/12 = 92%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 3.7,
      "max": 10,
-     "note": "鍙敤 11 鏉?
+     "note": "可用 11 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 0.8,
      "max": 4,
-     "note": "鏍锋湰 12 鏉?
+     "note": "样本 12 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 0.9,
      "max": 10,
-     "note": "鐙珛 1 鏉?
+     "note": "独立 1 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 0.8,
      "max": 6,
-     "note": "鐙珛鐜?7%"
+     "note": "独立率 7%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 10.0,
      "max": 10,
-     "note": "0 灏忔椂鍓嶆洿鏂?
+     "note": "0 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 14.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?43pp"
+     "note": "连败 0 · 近 6 轮波动 43pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 100%"
+     "note": "可连 100%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 6.0,
      "max": 6,
-     "note": "鏈夎鍙瘉 MIT 路 鑱氬悎"
+     "note": "有许可证 MIT · 聚合"
     }
    ],
    "priority_penalty": 0,
@@ -567,7 +567,7 @@
   },
   {
    "id": "au1rxx-clash",
-   "name": "Au1rxx路鍏嶈垂璁㈤槄",
+   "name": "Au1rxx·免费订阅",
    "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
    "type": "aggregator",
    "format": "clash",
@@ -597,61 +597,61 @@
    "grade": "A",
    "grade_raw": "A",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 27.5,
      "max": 32,
      "note": "51/88 = 58%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 5.9,
      "max": 10,
-     "note": "鍙敤 51 鏉?
+     "note": "可用 51 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 4.0,
      "max": 4,
-     "note": "鏍锋湰 88 鏉?
+     "note": "样本 88 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 8.9,
      "max": 10,
-     "note": "鐙珛 651 鏉?
+     "note": "独立 651 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 4.5,
      "max": 6,
-     "note": "鐙珛鐜?37%"
+     "note": "独立率 37%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 10.0,
      "max": 10,
-     "note": "0 灏忔椂鍓嶆洿鏂?
+     "note": "0 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 13.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?15pp"
+     "note": "连败 0 · 近 6 轮波动 15pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 96%"
+     "note": "可连 96%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 6.0,
      "max": 6,
-     "note": "鏈夎鍙瘉 MIT 路 鑱氬悎"
+     "note": "有许可证 MIT · 聚合"
     }
    ],
    "priority_penalty": 0,
@@ -691,61 +691,61 @@
    "grade": "B",
    "grade_raw": "B",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 32.0,
      "max": 32,
      "note": "14/17 = 82%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 4.1,
      "max": 10,
-     "note": "鍙敤 14 鏉?
+     "note": "可用 14 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 1.1,
      "max": 4,
-     "note": "鏍锋湰 17 鏉?
+     "note": "样本 17 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 4.0,
      "max": 10,
-     "note": "鐙珛 18 鏉?
+     "note": "独立 18 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 6.0,
      "max": 6,
-     "note": "鐙珛鐜?69%"
+     "note": "独立率 69%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 6.7,
      "max": 10,
-     "note": "13 灏忔椂鍓嶆洿鏂?
+     "note": "13 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 12.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?21pp"
+     "note": "连败 0 · 近 6 轮波动 21pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 96%"
+     "note": "可连 96%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 6.0,
      "max": 6,
-     "note": "鏈夎鍙瘉 GPL-3.0 路 鑱氬悎"
+     "note": "有许可证 GPL-3.0 · 聚合"
     }
    ],
    "priority_penalty": 0,
@@ -755,7 +755,7 @@
   },
   {
    "id": "leilao-verified",
-   "name": "LeilaoMi路verified",
+   "name": "LeilaoMi·verified",
    "url": "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/verified.yaml",
    "type": "aggregator",
    "format": "clash",
@@ -785,61 +785,61 @@
    "grade": "C",
    "grade_raw": "C",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 2.8,
      "max": 32,
      "note": "1/30 = 3%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 1.0,
      "max": 10,
-     "note": "鍙敤 1 鏉?
+     "note": "可用 1 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 2.0,
      "max": 4,
-     "note": "鏍锋湰 30 鏉?
+     "note": "样本 30 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 3.0,
      "max": 10,
-     "note": "鐙珛 8 鏉?
+     "note": "独立 8 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 6.0,
      "max": 6,
-     "note": "鐙珛鐜?57%"
+     "note": "独立率 57%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 10.0,
      "max": 10,
-     "note": "0 灏忔椂鍓嶆洿鏂?
+     "note": "0 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 14.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?0pp"
+     "note": "连败 0 · 近 6 轮波动 0pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 92%"
+     "note": "可连 92%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 6.0,
      "max": 6,
-     "note": "鏈夎鍙瘉 MIT 路 鑱氬悎"
+     "note": "有许可证 MIT · 聚合"
     }
    ],
    "priority_penalty": 0,
@@ -879,61 +879,61 @@
    "grade": "B",
    "grade_raw": "B",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 32.0,
      "max": 32,
      "note": "66/82 = 80%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 6.3,
      "max": 10,
-     "note": "鍙敤 66 鏉?
+     "note": "可用 66 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 4.0,
      "max": 4,
-     "note": "鏍锋湰 82 鏉?
+     "note": "样本 82 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 3.1,
      "max": 10,
-     "note": "鐙珛 9 鏉?
+     "note": "独立 9 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 0.2,
      "max": 6,
-     "note": "鐙珛鐜?2%"
+     "note": "独立率 2%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 10.0,
      "max": 10,
-     "note": "0 灏忔椂鍓嶆洿鏂?
+     "note": "0 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 12.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?17pp"
+     "note": "连败 0 · 近 6 轮波动 17pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 92%"
+     "note": "可连 92%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 3.0,
      "max": 6,
-     "note": "浠撳簱鏈０鏄庤鍙瘉 路 鑱氬悎"
+     "note": "仓库未声明许可证 · 聚合"
     }
    ],
    "priority_penalty": 0,
@@ -973,61 +973,61 @@
    "grade": "C",
    "grade_raw": "C",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 11.3,
      "max": 32,
      "note": "16/84 = 19%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 4.5,
      "max": 10,
-     "note": "鍙敤 19 鏉?
+     "note": "可用 19 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 4.0,
      "max": 4,
-     "note": "鏍锋湰 84 鏉?
+     "note": "样本 84 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 7.5,
      "max": 10,
-     "note": "鐙珛 234 鏉?
+     "note": "独立 234 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 6.0,
      "max": 6,
-     "note": "鐙珛鐜?64%"
+     "note": "独立率 64%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 6.7,
      "max": 10,
-     "note": "23 灏忔椂鍓嶆洿鏂?
+     "note": "23 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 14.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?2pp"
+     "note": "连败 0 · 近 6 轮波动 2pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 92%"
+     "note": "可连 92%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 3.0,
      "max": 6,
-     "note": "浠撳簱鏈０鏄庤鍙瘉 路 鑱氬悎"
+     "note": "仓库未声明许可证 · 聚合"
     }
    ],
    "priority_penalty": 0,
@@ -1037,7 +1037,7 @@
   },
   {
    "id": "radarhub-singbox",
-   "name": "radarhub路singbox",
+   "name": "radarhub·singbox",
    "url": "https://radarhub.top/sing-box.json",
    "type": "aggregator",
    "format": "singbox-json",
@@ -1067,61 +1067,61 @@
    "grade": "B",
    "grade_raw": "B",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 30.8,
      "max": 32,
      "note": "2/3 = 67%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 1.6,
      "max": 10,
-     "note": "鍙敤 2 鏉?
+     "note": "可用 2 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 0.2,
      "max": 4,
-     "note": "鏍锋湰 3 鏉?
+     "note": "样本 3 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 1.9,
      "max": 10,
-     "note": "鐙珛 3 鏉?
+     "note": "独立 3 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 0.1,
      "max": 6,
-     "note": "鐙珛鐜?1%"
+     "note": "独立率 1%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 10.0,
      "max": 10,
-     "note": "0 灏忔椂鍓嶆洿鏂?
+     "note": "0 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 11.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?75pp"
+     "note": "连败 0 · 近 6 轮波动 75pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 92%"
+     "note": "可连 92%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 3.0,
      "max": 6,
-     "note": "浠撳簱鏈０鏄庤鍙瘉 路 鑱氬悎"
+     "note": "仓库未声明许可证 · 聚合"
     }
    ],
    "priority_penalty": 0,
@@ -1161,61 +1161,61 @@
    "grade": "C",
    "grade_raw": "C",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 9.9,
      "max": 32,
      "note": "14/87 = 16%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 4.1,
      "max": 10,
-     "note": "鍙敤 14 鏉?
+     "note": "可用 14 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 4.0,
      "max": 4,
-     "note": "鏍锋湰 87 鏉?
+     "note": "样本 87 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 10.0,
      "max": 10,
-     "note": "鐙珛 2020 鏉?
+     "note": "独立 2020 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 6.0,
      "max": 6,
-     "note": "鐙珛鐜?95%"
+     "note": "独立率 95%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 4.0,
      "max": 10,
-     "note": "25 灏忔椂鍓嶆洿鏂?
+     "note": "25 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 14.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?8pp"
+     "note": "连败 0 · 近 6 轮波动 8pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 83%"
+     "note": "可连 83%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 3.0,
      "max": 6,
-     "note": "浠撳簱鏈０鏄庤鍙瘉 路 鑱氬悎"
+     "note": "仓库未声明许可证 · 聚合"
     }
    ],
    "priority_penalty": 0,
@@ -1225,7 +1225,7 @@
   },
   {
    "id": "ermao-v2ray",
-   "name": "灏旀瘺瀛惵稸2Ray",
+   "name": "尔毛子·V2Ray",
    "url": "https://blog.ermao.net/sub/v2ray/ermao.net",
    "type": "aggregator",
    "format": "v2ray-plain",
@@ -1255,61 +1255,61 @@
    "grade": "B",
    "grade_raw": "B",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 12.7,
      "max": 32,
      "note": "19/86 = 22%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 4.5,
      "max": 10,
-     "note": "鍙敤 19 鏉?
+     "note": "可用 19 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 4.0,
      "max": 4,
-     "note": "鏍锋湰 86 鏉?
+     "note": "样本 86 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 7.3,
      "max": 10,
-     "note": "鐙珛 203 鏉?
+     "note": "独立 203 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 5.5,
      "max": 6,
-     "note": "鐙珛鐜?46%"
+     "note": "独立率 46%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 6.7,
      "max": 10,
-     "note": "7 灏忔椂鍓嶆洿鏂?
+     "note": "7 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 12.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?23pp"
+     "note": "连败 0 · 近 6 轮波动 23pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 83%"
+     "note": "可连 83%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 6.0,
      "max": 6,
-     "note": "鏈夎鍙瘉 GPL-3.0 路 鑱氬悎"
+     "note": "有许可证 GPL-3.0 · 聚合"
     }
    ],
    "priority_penalty": 0,
@@ -1319,7 +1319,7 @@
   },
   {
    "id": "ermao-clash-reachable",
-   "name": "灏旀瘺瀛惵峰彲杩濩lash",
+   "name": "尔毛子·可连Clash",
    "url": "https://blog.ermao.net/sub/reachable/clash/ermao.net",
    "type": "aggregator",
    "format": "clash",
@@ -1349,61 +1349,61 @@
    "grade": "B",
    "grade_raw": "B",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 15.8,
      "max": 32,
      "note": "25/86 = 29%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 4.9,
      "max": 10,
-     "note": "鍙敤 25 鏉?
+     "note": "可用 25 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 4.0,
      "max": 4,
-     "note": "鏍锋湰 86 鏉?
+     "note": "样本 86 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 6.6,
      "max": 10,
-     "note": "鐙珛 128 鏉?
+     "note": "独立 128 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 5.2,
      "max": 6,
-     "note": "鐙珛鐜?44%"
+     "note": "独立率 44%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 6.7,
      "max": 10,
-     "note": "7 灏忔椂鍓嶆洿鏂?
+     "note": "7 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 11.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?26pp"
+     "note": "连败 0 · 近 6 轮波动 26pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 83%"
+     "note": "可连 83%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 6.0,
      "max": 6,
-     "note": "鏈夎鍙瘉 GPL-3.0 路 鑱氬悎"
+     "note": "有许可证 GPL-3.0 · 聚合"
     }
    ],
    "priority_penalty": 0,
@@ -1443,61 +1443,61 @@
    "grade": "A",
    "grade_raw": "A",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 28.3,
      "max": 32,
      "note": "51/85 = 60%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 5.9,
      "max": 10,
-     "note": "鍙敤 51 鏉?
+     "note": "可用 51 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 4.0,
      "max": 4,
-     "note": "鏍锋湰 85 鏉?
+     "note": "样本 85 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 7.4,
      "max": 10,
-     "note": "鐙珛 232 鏉?
+     "note": "独立 232 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 6.0,
      "max": 6,
-     "note": "鐙珛鐜?57%"
+     "note": "独立率 57%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 8.7,
      "max": 10,
-     "note": "5 灏忔椂鍓嶆洿鏂?
+     "note": "5 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 12.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?24pp"
+     "note": "连败 0 · 近 6 轮波动 24pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 79%"
+     "note": "可连 79%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 3.0,
      "max": 6,
-     "note": "浠撳簱鏈０鏄庤鍙瘉 路 鍘熷垱"
+     "note": "仓库未声明许可证 · 原创"
     }
    ],
    "priority_penalty": 0,
@@ -1537,61 +1537,61 @@
    "grade": "C",
    "grade_raw": "C",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 14.0,
      "max": 32,
      "note": "1/4 = 25%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 1.0,
      "max": 10,
-     "note": "鍙敤 1 鏉?
+     "note": "可用 1 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 0.3,
      "max": 4,
-     "note": "鏍锋湰 4 鏉?
+     "note": "样本 4 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 2.2,
      "max": 10,
-     "note": "鐙珛 4 鏉?
+     "note": "独立 4 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 3.0,
      "max": 6,
-     "note": "鐙珛鐜?25%"
+     "note": "独立率 25%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 6.7,
      "max": 10,
-     "note": "19 灏忔椂鍓嶆洿鏂?
+     "note": "19 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 12.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?17pp"
+     "note": "连败 0 · 近 6 轮波动 17pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 8.0,
      "max": 8,
-     "note": "鍙繛 75%"
+     "note": "可连 75%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 3.0,
      "max": 6,
-     "note": "浠撳簱鏈０鏄庤鍙瘉 路 鍘熷垱"
+     "note": "仓库未声明许可证 · 原创"
     }
    ],
    "priority_penalty": 0,
@@ -1631,61 +1631,61 @@
    "grade": "B",
    "grade_raw": "B",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 15.6,
      "max": 32,
      "note": "25/88 = 28%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 4.9,
      "max": 10,
-     "note": "鍙敤 25 鏉?
+     "note": "可用 25 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 4.0,
      "max": 4,
-     "note": "鏍锋湰 88 鏉?
+     "note": "样本 88 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 10.0,
      "max": 10,
-     "note": "鐙珛 2543 鏉?
+     "note": "独立 2543 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 6.0,
      "max": 6,
-     "note": "鐙珛鐜?52%"
+     "note": "独立率 52%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 10.0,
      "max": 10,
-     "note": "0 灏忔椂鍓嶆洿鏂?
+     "note": "0 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 13.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?14pp"
+     "note": "连败 0 · 近 6 轮波动 14pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 6.2,
      "max": 8,
-     "note": "鍙繛 54%"
+     "note": "可连 54%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 6.0,
      "max": 6,
-     "note": "鏈夎鍙瘉 GPL-3.0 路 鑱氬悎"
+     "note": "有许可证 GPL-3.0 · 聚合"
     }
    ],
    "priority_penalty": 0,
@@ -1725,61 +1725,61 @@
    "grade": "C",
    "grade_raw": "C",
    "state": "ok",
-   "state_label": "姝ｅ父",
+   "state_label": "正常",
    "dims": [
     {
-     "name": "鐪熷疄鍙敤鐜?,
+     "name": "真实可用率",
      "score": 5.8,
      "max": 32,
      "note": "7/85 = 8%"
     },
     {
-     "name": "鐪熷疄鍙敤鏉℃暟",
+     "name": "真实可用条数",
      "score": 3.1,
      "max": 10,
-     "note": "鍙敤 7 鏉?
+     "note": "可用 7 条"
     },
     {
-     "name": "鏍锋湰缃俊",
+     "name": "样本置信",
      "score": 4.0,
      "max": 4,
-     "note": "鏍锋湰 85 鏉?
+     "note": "样本 85 条"
     },
     {
-     "name": "鐙珛鏂板",
+     "name": "独立新增",
      "score": 10.0,
      "max": 10,
-     "note": "鐙珛 1676 鏉?
+     "note": "独立 1676 条"
     },
     {
-     "name": "鐙珛鐜?,
+     "name": "独立率",
      "score": 5.2,
      "max": 6,
-     "note": "鐙珛鐜?43%"
+     "note": "独立率 43%"
     },
     {
-     "name": "鏂伴矞搴?,
+     "name": "新鲜度",
      "score": 6.7,
      "max": 10,
-     "note": "22 灏忔椂鍓嶆洿鏂?
+     "note": "22 小时前更新"
     },
     {
-     "name": "绋冲畾鎬?,
+     "name": "稳定性",
      "score": 14.0,
      "max": 14,
-     "note": "杩炶触 0 路 杩?6 杞尝鍔?5pp"
+     "note": "连败 0 · 近 6 轮波动 5pp"
     },
     {
-     "name": "TCP 鍙繛鐜?,
+     "name": "TCP 可连率",
      "score": 4.3,
      "max": 8,
-     "note": "鍙繛 38%"
+     "note": "可连 38%"
     },
     {
-     "name": "鍚堣/绫诲瀷",
+     "name": "合规/类型",
      "score": 6.0,
      "max": 6,
-     "note": "鏈夎鍙瘉 MIT 路 鑱氬悎"
+     "note": "有许可证 MIT · 聚合"
     }
    ],
    "priority_penalty": 0,
