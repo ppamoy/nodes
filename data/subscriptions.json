@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-03 16:48",
+ "updated": "2026-12-04 09:09",
  "formats": [
   "clash",
   "singbox",
@@ -11,23 +11,23 @@
   {
    "key": "all",
    "label": "全部节点",
-   "count": 11564,
+   "count": 11362,
    "files": {
     "clash": {
      "file": "all.yaml",
-     "verified": 11564
+     "verified": 11362
     },
     "singbox": {
      "file": "all.json",
-     "verified": 11564
+     "verified": 11362
     },
     "uri": {
      "file": "all.txt",
-     "verified": 11564
+     "verified": 11362
     },
     "b64": {
      "file": "all.b64",
-     "verified": 11564
+     "verified": 11362
     }
    }
   },
@@ -57,23 +57,23 @@
   {
    "key": "verified",
    "label": "验证通过（稳定 + 本轮通过）",
-   "count": 200,
+   "count": 196,
    "files": {
     "clash": {
      "file": "verified.yaml",
-     "verified": 200
+     "verified": 196
     },
     "singbox": {
      "file": "verified.json",
-     "verified": 200
+     "verified": 196
     },
     "uri": {
      "file": "verified.txt",
-     "verified": 200
+     "verified": 196
     },
     "b64": {
      "file": "verified.b64",
-     "verified": 200
+     "verified": 196
     }
    }
   },
@@ -126,23 +126,23 @@
   {
    "key": "fast",
    "label": "高速（≥1000KB/s）",
-   "count": 135,
+   "count": 147,
    "files": {
     "clash": {
      "file": "fast.yaml",
-     "verified": 135
+     "verified": 147
     },
     "singbox": {
      "file": "fast.json",
-     "verified": 135
+     "verified": 147
     },
     "uri": {
      "file": "fast.txt",
-     "verified": 135
+     "verified": 147
     },
     "b64": {
      "file": "fast.b64",
-     "verified": 135
+     "verified": 147
     }
    }
   },
@@ -172,138 +172,138 @@
   {
    "key": "tw",
    "label": "中国台湾",
-   "count": 8,
+   "count": 9,
    "files": {
     "clash": {
      "file": "tw.yaml",
-     "verified": 8
+     "verified": 9
     },
     "singbox": {
      "file": "tw.json",
-     "verified": 8
+     "verified": 9
     },
     "uri": {
      "file": "tw.txt",
-     "verified": 8
+     "verified": 9
     },
     "b64": {
      "file": "tw.b64",
-     "verified": 8
+     "verified": 9
     }
    }
   },
   {
    "key": "jp",
    "label": "日本",
-   "count": 21,
+   "count": 42,
    "files": {
     "clash": {
      "file": "jp.yaml",
-     "verified": 21
+     "verified": 42
     },
     "singbox": {
      "file": "jp.json",
-     "verified": 21
+     "verified": 42
     },
     "uri": {
      "file": "jp.txt",
-     "verified": 21
+     "verified": 42
     },
     "b64": {
      "file": "jp.b64",
-     "verified": 21
+     "verified": 42
     }
    }
   },
   {
    "key": "sg",
    "label": "新加坡",
-   "count": 11,
+   "count": 12,
    "files": {
     "clash": {
      "file": "sg.yaml",
-     "verified": 11
+     "verified": 12
     },
     "singbox": {
      "file": "sg.json",
-     "verified": 11
+     "verified": 12
     },
     "uri": {
      "file": "sg.txt",
-     "verified": 11
+     "verified": 12
     },
     "b64": {
      "file": "sg.b64",
-     "verified": 11
+     "verified": 12
     }
    }
   },
   {
    "key": "us",
    "label": "美国",
-   "count": 109,
+   "count": 118,
    "files": {
     "clash": {
      "file": "us.yaml",
-     "verified": 109
+     "verified": 118
     },
     "singbox": {
      "file": "us.json",
-     "verified": 109
+     "verified": 118
     },
     "uri": {
      "file": "us.txt",
-     "verified": 109
+     "verified": 118
     },
     "b64": {
      "file": "us.b64",
-     "verified": 109
+     "verified": 118
     }
    }
   },
   {
    "key": "kr",
    "label": "韩国",
-   "count": 10,
+   "count": 6,
    "files": {
     "clash": {
      "file": "kr.yaml",
-     "verified": 10
+     "verified": 6
     },
     "singbox": {
      "file": "kr.json",
-     "verified": 10
+     "verified": 6
     },
     "uri": {
      "file": "kr.txt",
-     "verified": 10
+     "verified": 6
     },
     "b64": {
      "file": "kr.b64",
-     "verified": 10
+     "verified": 6
     }
    }
   },
   {
    "key": "eu",
    "label": "欧洲",
-   "count": 143,
+   "count": 171,
    "files": {
     "clash": {
      "file": "eu.yaml",
-     "verified": 143
+     "verified": 171
     },
     "singbox": {
      "file": "eu.json",
-     "verified": 143
+     "verified": 171
     },
     "uri": {
      "file": "eu.txt",
-     "verified": 143
+     "verified": 171
     },
     "b64": {
      "file": "eu.b64",
-     "verified": 143
+     "verified": 171
     }
    }
   }
