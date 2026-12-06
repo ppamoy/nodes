@@ -309,13 +309,27 @@ jobs:
           else
             echo "跳过速度版: 无 lowlat.yaml 或 router_export_speed.py"
           fi
+          # ===== [DSH fork] anytls 订阅: 从全量导出里提取 anytls 节点 =====
+          # anytls 是当前国内线路唯一能真握手且速度快的协议类型，
+          # 但 fast/lowlat 榜里没有；单独加密发布，供路由器/本机自动更新节点池。
+          if [ -f export/subs/all.yaml ] && [ -f router_export_anytls.py ]; then
+            python3 router_export_anytls.py export/subs/all.yaml export/subs/anytls_only.yaml
+            if [ -s export/subs/anytls_only.yaml ]; then
+              openssl enc -aes-256-cbc -pbkdf2 -iter 10000 -salt \
+                -in export/subs/anytls_only.yaml -out data/anytls.enc \
+                -pass pass:"$SUB_ENC_KEY"
+              na=$(grep -c '^- name:' export/subs/anytls_only.yaml || true)
+              printf 'updated=%s nodes=%s\n' "$TS" "$na" > data/anytls.meta
+              echo "anytls订阅: data/anytls.enc ($na nodes)"
+            fi
+          fi
 
       # 把加密产物一起提交（在"提交更新"之后单列，避免改动上游提交步骤）
       - name: 提交加密订阅（fork 本地）
         if: steps.gate.outputs.skip != 'true'
         continue-on-error: true
         run: |
-          git add -f data/sub.enc data/sub.meta data/sub_speed.enc data/sub_speed.meta 2>/dev/null || true
+          git add -f data/sub.enc data/sub.meta data/sub_speed.enc data/sub_speed.meta data/anytls.enc data/anytls.meta 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "加密订阅无变化"
             exit 0
